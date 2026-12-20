@@ -1,0 +1,23 @@
+\begin{table}[H]\centering
+\scriptsize
+\caption{Third run: all models trained in the Colab notebook on a Tesla T4 GPU (seed 0, one run each), with confusion-matrix counts.}\label{tab:gpu}
+\begin{tabular}{lllllllrrrr}\toprule
+Model & Train & Test & F1 & Recall & FPR & ROC-AUC & TN & FP & FN & TP \\\midrule
+Random Forest & CSE & CSE & 0.919 & 0.872 & 0.027 & 0.949 & 72310 & 2027 & 10377 & 70635 \\
+MLP & CSE & CSE & 0.923 & 0.859 & 0.003 & 0.944 & 74147 & 190 & 11449 & 69563 \\
+FT-Transformer & CSE & CSE & 0.924 & 0.860 & 0.001 & 0.943 & 74242 & 95 & 11309 & 69703 \\
+Autoencoder & CSE & CSE & 0.885 & 0.832 & 0.051 & 0.904 & 70518 & 3819 & 13647 & 67365 \\
+Random Forest & CSE & UNSW & 0.020 & 0.010 & 0.002 & 0.526 & 122705 & 200 & 5663 & 59 \\
+MLP & CSE & UNSW & 0.043 & 0.028 & 0.012 & 0.335 & 121427 & 1478 & 5562 & 160 \\
+FT-Transformer & CSE & UNSW & 0.353 & 0.245 & 0.007 & 0.674 & 122088 & 817 & 4319 & 1403 \\
+Autoencoder & CSE & UNSW & 0.093 & 0.994 & 0.898 & 0.356 & 12568 & 110337 & 36 & 5686 \\
+Random Forest & UNSW & CSE & 0.050 & 0.030 & 0.171 & 0.554 & 61658 & 12679 & 78600 & 2412 \\
+MLP & UNSW & CSE & 0.320 & 0.245 & 0.315 & 0.653 & 50935 & 23402 & 61144 & 19868 \\
+FT-Transformer & UNSW & CSE & 0.803 & 0.898 & 0.370 & 0.657 & 46834 & 27503 & 8267 & 72745 \\
+Autoencoder & UNSW & CSE & 0.770 & 0.917 & 0.508 & 0.814 & 36591 & 37746 & 6694 & 74318 \\
+Random Forest & UNSW & UNSW & 0.923 & 0.932 & 0.004 & 0.998 & 122399 & 506 & 387 & 5335 \\
+MLP & UNSW & UNSW & 0.889 & 0.992 & 0.011 & 0.997 & 121528 & 1377 & 44 & 5678 \\
+FT-Transformer & UNSW & UNSW & 0.889 & 0.999 & 0.012 & 0.997 & 121484 & 1421 & 7 & 5715 \\
+Autoencoder & UNSW & UNSW & 0.625 & 0.943 & 0.050 & 0.978 & 116753 & 6152 & 326 & 5396 \\
+\bottomrule\end{tabular}
+\end{table}

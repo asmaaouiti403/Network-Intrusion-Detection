@@ -1,0 +1,23 @@
+\begin{table}[H]\centering
+\scriptsize
+\caption{Extended metrics of the main runs (all 41 features, mean over seeds). Accuracy is high for the all-benign guess on UNSW, so it is shown only for completeness.}\label{tab:extra}
+\begin{tabular}{lllrrrr}\toprule
+Model & Train & Test & Attack share & Accuracy & Macro-F1 & FPR at 95\% recall \\\midrule
+Random Forest & UNSW & UNSW & 0.044 & 0.993 & 0.960 & 0.005 \\
+MLP & UNSW & UNSW & 0.044 & 0.989 & 0.943 & 0.009 \\
+FT-Transformer & UNSW & UNSW & 0.044 & 0.989 & 0.941 & 0.008 \\
+Autoencoder & UNSW & UNSW & 0.044 & 0.947 & 0.785 & 0.059 \\
+Random Forest & UNSW & CSE & 0.521 & 0.420 & 0.327 & 0.810 \\
+MLP & UNSW & CSE & 0.521 & 0.491 & 0.464 & 0.736 \\
+FT-Transformer & UNSW & CSE & 0.521 & 0.771 & 0.764 & 0.697 \\
+Autoencoder & UNSW & CSE & 0.521 & 0.676 & 0.643 & 0.706 \\
+Random Forest & CSE & UNSW & 0.044 & 0.951 & 0.498 & 0.976 \\
+MLP & CSE & UNSW & 0.044 & 0.925 & 0.541 & 0.999 \\
+FT-Transformer & CSE & UNSW & 0.044 & 0.964 & 0.703 & 0.816 \\
+Autoencoder & CSE & UNSW & 0.044 & 0.143 & 0.141 & 0.854 \\
+Random Forest & CSE & CSE & 0.521 & 0.921 & 0.921 & 0.462 \\
+MLP & CSE & CSE & 0.521 & 0.925 & 0.925 & 0.519 \\
+FT-Transformer & CSE & CSE & 0.521 & 0.926 & 0.926 & 0.522 \\
+Autoencoder & CSE & CSE & 0.521 & 0.896 & 0.896 & 0.700 \\
+\bottomrule\end{tabular}
+\end{table}

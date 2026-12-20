@@ -1,0 +1,15 @@
+\begin{table}[H]\centering
+\footnotesize
+\caption{Decision trees that see only MIN\_TTL.}\label{tab:ttl}
+\begin{tabular}{lllrr}\toprule
+Tree & Train & Test & Recall & ROC-AUC \\\midrule
+depth 1 & UNSW & UNSW & 0.999 & 0.989 \\
+depth 3 & UNSW & UNSW & 0.999 & 0.992 \\
+depth 1 & CSE & CSE & 0.899 & 0.756 \\
+depth 3 & CSE & CSE & 0.859 & 0.920 \\
+depth 1 & CSE & UNSW & 0.999 & 0.989 \\
+depth 3 & CSE & UNSW & 0.529 & 0.991 \\
+depth 1 & UNSW & CSE & 0.898 & 0.756 \\
+depth 3 & UNSW & CSE & 0.000 & 0.251 \\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[H]\centering
+\scriptsize
+\caption{Mitigation attempts (mean of 2 seeds; the target test split is used only for evaluation). Domain leak AUC: ROC-AUC of a logistic regression that predicts the network from the frozen [CLS] embedding (0.5 = no leak).}\label{tab:mitig}
+\begin{tabular}{llrrrr}\toprule
+Direction & Variant & ROC-AUC & Recall & FPR & Domain leak AUC \\\midrule
+UNSW$\to$CSE & FT-Transformer, source scaler (baseline) & 0.701 & 0.717 & 0.369 & 0.997 \\
+UNSW$\to$CSE & FT-Transformer, target's own scaler & 0.418 & 0.298 & 0.666 & 0.997 \\
+UNSW$\to$CSE & FT-Transformer + 1,000 labelled target flows & 0.757 & 0.876 & 0.386 & -- \\
+UNSW$\to$CSE & Domain-adversarial FT-Transformer & 0.259 & 0.149 & 0.158 & 1.000 \\
+UNSW$\to$CSE & Autoencoder, source threshold (baseline) & 0.803 & 0.909 & 0.454 & -- \\
+UNSW$\to$CSE & Autoencoder, target's own scaler, source threshold & 0.371 & 0.991 & 1.000 & -- \\
+UNSW$\to$CSE & Autoencoder, target's own scaler, threshold from 2,000 benign target flows & 0.371 & 0.062 & 0.045 & -- \\
+CSE$\to$UNSW & FT-Transformer, source scaler (baseline) & 0.682 & 0.389 & 0.008 & 0.999 \\
+CSE$\to$UNSW & FT-Transformer, target's own scaler & 0.100 & 0.077 & 0.572 & 0.999 \\
+CSE$\to$UNSW & FT-Transformer + 1,000 labelled target flows & 0.662 & 0.007 & 0.010 & -- \\
+CSE$\to$UNSW & Domain-adversarial FT-Transformer & 0.448 & 0.535 & 0.224 & 0.999 \\
+CSE$\to$UNSW & Autoencoder, source threshold (baseline) & 0.378 & 0.996 & 0.915 & -- \\
+CSE$\to$UNSW & Autoencoder, target's own scaler, source threshold & 0.854 & 1.000 & 0.992 & -- \\
+CSE$\to$UNSW & Autoencoder, target's own scaler, threshold from 2,000 benign target flows & 0.854 & 0.378 & 0.046 & -- \\
+\bottomrule\end{tabular}
+\end{table}

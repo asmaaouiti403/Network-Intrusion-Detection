@@ -1,0 +1,19 @@
+\begin{table}[H]\centering
+\footnotesize
+\caption{Ablation (seed means). F1 is in-dataset; AUC is cross-dataset ROC-AUC (U = UNSW, C = CSE). Ablation rows for the Transformer use one seed.}\label{tab:abl}
+\begin{tabular}{llrrrr}\toprule
+Model & Features & F1 U$\to$U & F1 C$\to$C & AUC U$\to$C & AUC C$\to$U \\\midrule
+Random Forest & all & 0.923 & 0.92 & 0.5 & 0.591 \\
+Random Forest & no\_ports & 0.92 & 0.9 & 0.483 & 0.456 \\
+Random Forest & no\_ports\_ttl & 0.918 & 0.9 & 0.106 & 0.271 \\
+MLP & all & 0.892 & 0.923 & 0.687 & 0.329 \\
+MLP & no\_ports & 0.897 & 0.923 & 0.661 & 0.198 \\
+MLP & no\_ports\_ttl & 0.887 & 0.922 & 0.527 & 0.332 \\
+FT-Transformer & all & 0.889 & 0.924 & 0.715 & 0.723 \\
+FT-Transformer & no\_ports & 0.89 & 0.923 & 0.722 & 0.729 \\
+FT-Transformer & no\_ports\_ttl & 0.886 & 0.922 & 0.601 & 0.075 \\
+Autoencoder & all & 0.599 & 0.895 & 0.776 & 0.367 \\
+Autoencoder & no\_ports & 0.609 & 0.894 & 0.791 & 0.47 \\
+Autoencoder & no\_ports\_ttl & 0.559 & 0.892 & 0.812 & 0.457 \\
+\bottomrule\end{tabular}
+\end{table}

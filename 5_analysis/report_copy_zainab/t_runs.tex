@@ -1,0 +1,23 @@
+\begin{table}[H]\centering
+\scriptsize
+\caption{All runs together (3 main seeds, cloud CPU re-run, Colab T4 run and Mac run; the Transformer has one run fewer). Ranges are minimum--maximum over runs.}\label{tab:runs}
+\begin{tabular}{llrrrrr}\toprule
+Direction & Model & Runs & Mean ROC-AUC & ROC-AUC range & Recall range & FPR range \\\midrule
+CSE$\to$CSE & Random Forest & 6 & 0.949 & 0.949--0.949 & 0.87--0.87 & 0.023--0.028 \\
+CSE$\to$CSE & MLP & 6 & 0.944 & 0.943--0.944 & 0.86--0.86 & 0.002--0.003 \\
+CSE$\to$CSE & FT-Transformer & 5 & 0.943 & 0.942--0.943 & 0.86--0.86 & 0.001--0.002 \\
+CSE$\to$CSE & Autoencoder & 6 & 0.905 & 0.902--0.910 & 0.82--0.85 & 0.050--0.052 \\
+CSE$\to$UNSW & Random Forest & 6 & 0.578 & 0.526--0.623 & 0.01--0.02 & 0.001--0.011 \\
+CSE$\to$UNSW & MLP & 6 & 0.326 & 0.262--0.399 & 0.03--0.17 & 0.012--0.071 \\
+CSE$\to$UNSW & FT-Transformer & 5 & 0.763 & 0.601--0.860 & 0.24--0.45 & 0.004--0.008 \\
+CSE$\to$UNSW & Autoencoder & 6 & 0.371 & 0.353--0.411 & 0.99--1.00 & 0.895--0.898 \\
+UNSW$\to$CSE & Random Forest & 6 & 0.537 & 0.378--0.614 & 0.03--0.05 & 0.171--0.175 \\
+UNSW$\to$CSE & MLP & 6 & 0.671 & 0.639--0.707 & 0.04--0.29 & 0.182--0.315 \\
+UNSW$\to$CSE & FT-Transformer & 5 & 0.682 & 0.630--0.732 & 0.10--0.90 & 0.194--0.370 \\
+UNSW$\to$CSE & Autoencoder & 6 & 0.792 & 0.757--0.814 & 0.92--0.95 & 0.501--0.687 \\
+UNSW$\to$UNSW & Random Forest & 6 & 0.998 & 0.998--0.999 & 0.93--0.97 & 0.004--0.007 \\
+UNSW$\to$UNSW & MLP & 6 & 0.997 & 0.997--0.997 & 0.99--0.99 & 0.010--0.011 \\
+UNSW$\to$UNSW & FT-Transformer & 5 & 0.997 & 0.997--0.997 & 1.00--1.00 & 0.011--0.012 \\
+UNSW$\to$UNSW & Autoencoder & 6 & 0.974 & 0.973--0.978 & 0.87--0.94 & 0.050--0.050 \\
+\bottomrule\end{tabular}
+\end{table}

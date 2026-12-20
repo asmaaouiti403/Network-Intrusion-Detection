@@ -1,0 +1,7 @@
+features,flows,n_per_dataset,domain_AUC
+all,benign only,60000,1.0
+all,all flows,60000,1.0
+no_ports,benign only,60000,1.0
+no_ports,all flows,60000,1.0
+no_ports_ttl,benign only,60000,1.0
+no_ports_ttl,all flows,60000,1.0

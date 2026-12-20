@@ -1,0 +1,13 @@
+model,features,F1 unsw→unsw,F1 cse→cse,AUC unsw→cse,AUC cse→unsw
+Random Forest,all,0.923,0.92,0.5,0.591
+Random Forest,no_ports,0.92,0.9,0.483,0.456
+Random Forest,no_ports_ttl,0.918,0.9,0.106,0.271
+MLP,all,0.892,0.923,0.687,0.329
+MLP,no_ports,0.897,0.923,0.661,0.198
+MLP,no_ports_ttl,0.887,0.922,0.527,0.332
+FT-Transformer,all,0.889,0.924,0.715,0.723
+FT-Transformer,no_ports,0.89,0.923,0.722,0.729
+FT-Transformer,no_ports_ttl,0.886,0.922,0.601,0.075
+Autoencoder,all,0.599,0.895,0.776,0.367
+Autoencoder,no_ports,0.609,0.894,0.791,0.47
+Autoencoder,no_ports_ttl,0.559,0.892,0.812,0.457

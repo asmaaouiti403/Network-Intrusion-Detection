@@ -1,0 +1,23 @@
+\begin{table}[H]\centering
+\scriptsize
+\caption{Independent re-run of all models by the training notebook (seed 0, one run each), with confusion-matrix counts.}\label{tab:rerun}
+\begin{tabular}{lllllllrrrr}\toprule
+Model & Train & Test & F1 & Recall & FPR & ROC-AUC & TN & FP & FN & TP \\\midrule
+Random Forest & CSE & CSE & 0.920 & 0.871 & 0.023 & 0.949 & 72596 & 1741 & 10473 & 70539 \\
+MLP & CSE & CSE & 0.923 & 0.859 & 0.003 & 0.944 & 74146 & 191 & 11446 & 69566 \\
+FT-Transformer & CSE & CSE & 0.923 & 0.858 & 0.001 & 0.942 & 74284 & 53 & 11537 & 69475 \\
+Autoencoder & CSE & CSE & 0.893 & 0.844 & 0.051 & 0.904 & 70577 & 3760 & 12654 & 68358 \\
+Random Forest & CSE & UNSW & 0.031 & 0.016 & 0.001 & 0.623 & 122820 & 85 & 5630 & 92 \\
+MLP & CSE & UNSW & 0.040 & 0.027 & 0.016 & 0.298 & 120996 & 1909 & 5567 & 155 \\
+FT-Transformer & CSE & UNSW & 0.559 & 0.448 & 0.007 & 0.860 & 122017 & 888 & 3160 & 2562 \\
+Autoencoder & CSE & UNSW & 0.094 & 0.997 & 0.896 & 0.355 & 12762 & 110143 & 17 & 5705 \\
+Random Forest & UNSW & CSE & 0.090 & 0.054 & 0.172 & 0.614 & 61572 & 12765 & 76608 & 4404 \\
+MLP & UNSW & CSE & 0.068 & 0.043 & 0.229 & 0.671 & 57307 & 17030 & 77541 & 3471 \\
+FT-Transformer & UNSW & CSE & 0.155 & 0.099 & 0.194 & 0.694 & 59885 & 14452 & 72965 & 8047 \\
+Autoencoder & UNSW & CSE & 0.757 & 0.927 & 0.570 & 0.802 & 31953 & 42384 & 5903 & 75109 \\
+Random Forest & UNSW & UNSW & 0.924 & 0.974 & 0.006 & 0.998 & 122146 & 759 & 151 & 5571 \\
+MLP & UNSW & UNSW & 0.890 & 0.994 & 0.011 & 0.997 & 121538 & 1367 & 37 & 5685 \\
+FT-Transformer & UNSW & UNSW & 0.891 & 0.998 & 0.011 & 0.997 & 121511 & 1394 & 10 & 5712 \\
+Autoencoder & UNSW & UNSW & 0.597 & 0.877 & 0.050 & 0.973 & 116818 & 6087 & 702 & 5020 \\
+\bottomrule\end{tabular}
+\end{table}

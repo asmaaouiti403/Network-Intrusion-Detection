@@ -1,0 +1,10 @@
+torch>=2.2
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+streamlit>=1.30
+joblib
+pyarrow
+jupyter

@@ -1,0 +1,11 @@
+\begin{table}[H]\centering\scriptsize\caption{Hyperparameter sensitivity on the validation split (test sets not used). Baseline = settings of Table~\ref{tab:train}. ``Best'' = variant with the highest validation ROC-AUC.}\label{tab:tuning}
+\begin{tabular}{llllrrr}\toprule Source & Model & Baseline ROC-AUC / PR-AUC & Best variant & Best AUC & $\Delta$ AUC & $\Delta$ PR-AUC (best)\\\midrule
+UNSW & Random Forest & 0.9983 / 0.948 & min\_samples\_leaf 5 & 0.9987 & +0.0004 & +0.010 \\
+UNSW & MLP & 0.9973 / 0.910 & 300k flows & 0.9980 & +0.0006 & +0.023 \\
+UNSW & FT-Transformer & 0.9968 / 0.902 & 10 epochs & 0.9980 & +0.0012 & +0.033 \\
+UNSW & Autoencoder & 0.9755 / 0.526 & 30 epochs & 0.9812 & +0.0057 & +0.051 \\
+CSE & Random Forest & 0.9488 / 0.966 & max\_depth 20 & 0.9524 & +0.0036 & +0.003 \\
+CSE & MLP & 0.9432 / 0.963 & 10 epochs & 0.9440 & +0.0008 & +0.000 \\
+CSE & FT-Transformer & 0.9429 / 0.963 & 10 epochs & 0.9439 & +0.0010 & +0.001 \\
+CSE & Autoencoder & 0.9143 / 0.938 & 30 epochs & 0.9153 & +0.0011 & +0.001 \\
+\bottomrule\end{tabular}\end{table}
